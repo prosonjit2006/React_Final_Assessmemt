@@ -7,8 +7,7 @@ generated `<meta>` tags out.
 
 Inspired by [opengraph.xyz](https://www.opengraph.xyz/).
 
-**Live demo:** _add your deployed URL here_
-**Repo:** _add your GitHub repo URL here_
+**Live demo:** [_WebPage_](https://react-final-assessmemt.vercel.app/)
 
 ---
 
@@ -30,7 +29,7 @@ Inspired by [opengraph.xyz](https://www.opengraph.xyz/).
 | Data fetching / caching | TanStack Query (`@tanstack/react-query`)          |
 | Client state            | Zustand                                           |
 | Styling                 | Tailwind CSS + shadcn/ui                          |
-| Forms & validation      | React Hook Form + Zod                             |
+| Forms & validation      | React Hook Form + Yup                             |
 | HTML parsing            | Cheerio (server-side, inside a Next.js API route) |
 | HTTP client             | Axios                                             |
 
@@ -111,11 +110,4 @@ src/
 - Some sites block server-side/bot requests (Cloudflare, etc.) — the scrape will return a clear error message rather than partial or fake data in that case.
 - No caching layer on repeated scrapes of the same URL — fine for demo use; would add a short-TTL cache for production traffic.
 
-## Deployment
 
-Deployed on Vercel:
-
-1. Push the repo to GitHub.
-2. Import the repo in [Vercel](https://vercel.com/new).
-3. No environment variables needed — deploy as-is.
-4. Vercel auto-detects the Next.js app and builds/deploys it.
