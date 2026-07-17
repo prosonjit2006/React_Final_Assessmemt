@@ -23,16 +23,16 @@ Inspired by [opengraph.xyz](https://www.opengraph.xyz/).
 
 ## Tech Stack
 
-| Layer | Choice |
-|---|---|
-| Framework | Next.js (App Router) |
-| Language | TypeScript |
-| Data fetching / caching | TanStack Query (`@tanstack/react-query`) |
-| Client state | Zustand |
-| Styling | Tailwind CSS + shadcn/ui |
-| Forms & validation | React Hook Form + Zod |
-| HTML parsing | Cheerio (server-side, inside a Next.js API route) |
-| HTTP client | Axios |
+| Layer                   | Choice                                            |
+| ----------------------- | ------------------------------------------------- |
+| Framework               | Next.js (App Router)                              |
+| Language                | TypeScript                                        |
+| Data fetching / caching | TanStack Query (`@tanstack/react-query`)          |
+| Client state            | Zustand                                           |
+| Styling                 | Tailwind CSS + shadcn/ui                          |
+| Forms & validation      | React Hook Form + Zod                             |
+| HTML parsing            | Cheerio (server-side, inside a Next.js API route) |
+| HTTP client             | Axios                                             |
 
 > The scrape happens through a Next.js API route (`/api/scrape`) rather than a third-party
 > API, so there's no API key to manage and no client-side CORS issue when fetching
@@ -119,7 +119,3 @@ Deployed on Vercel:
 2. Import the repo in [Vercel](https://vercel.com/new).
 3. No environment variables needed — deploy as-is.
 4. Vercel auto-detects the Next.js app and builds/deploys it.
-
-## License
-
-MIT

@@ -1,7 +1,6 @@
 "use client";
 
 import { useMetaStore } from "@/store/useMetaStore";
-import React from "react";
 
 const tabs = [
   { id: "facebook", label: "Facebook" },
